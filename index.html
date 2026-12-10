@@ -1,143 +1,99 @@
 <!DOCTYPE html>
-<! color scheme https://paletton.com/#uid=33s0u0k8bs2fSiIchnk4yzG1EOt>
 <html lang="en">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <head>
-<title>Regina Sarmiento</title>
-<link rel="icon" href="https://github.com/reginasar/reginasar.github.io/media/pomelo_icon.png" sizes="16x16 32x32" type="image/png">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-  box-sizing: border-box;
-}
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The grey cat</title>
+  <style>
+    html,* { font-family: 'Inter'; box-sizing: border-box; }
+    body { background-color: #222; color: #fff; line-height:1.6;}
+    .lead { font-size: 1.5rem; font-weight: 300; }
+    .container { margin: 150px auto; max-width: 960px; }
 
-body {
-  font-family: Didot, sans-serif, Arial, Helvetica;
-}
-
-/* Style the header */
-.header {
+      /* Style the footer */
+.footer {
   background-color: #D0D7DA;
-  padding: 30px;
+  padding: 80px;
   text-align: center;
-  font-size: 2.2em;
 }
 
-/* Create three equal columns that floats next to each other */
-.column {
+.bottom-left {
+  position: absolute;
+  bottom: 8px;
+  left: 100px;
+}
+
+.leftcolumn {
   float: left;
-  width: 33.33%;
-  padding: 10px;
-  height: 500px; /* Should be removed. Only for demonstration */
-  transition: transform .2s;
-  text-align: center;
+  width: auto;
+  max-width: 47.5vw;
+  height: 98vh; /* Should be removed. Only for demonstration */
+  text-align: auto;
+  z-index: 1;
 }
 
+.homeimg {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  bottom: 20px;
+  left: 150px;
+  z-index: 2;
+  cursor: pointer;
+}
 
-.column:hover {
+.homeimg:hover {
   transform: scale(1.1); /* (Note: if the zoom is too large, it will go outside of the viewport) */
 }
 
-.button {
-  transition: all .2s ease-in-out;
+.vortex {
+  position: absolute;
+  width: 50px;
+  height: 100px;
+  top: 30vh;
+  right: 30px;
+  z-index: 2;
+  cursor: pointer;
 }
 
-.button:hover {
-  transform: scale(1.5);
+.vortex:hover {
+  transform: scale(1.1); /* (Note: if the zoom is too large, it will go outside of the viewport) */
 }
 
-/* Clear floats after the columns */
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
+.centrecolumn {
+  float: left;
+  height: 98vh;
+  width: calc(100vw - 79vh);
+  /*max-height: 98vh; Should be removed. Only for demonstration */
 }
 
-/* Style the footer */
-.footer {
-  background-color: #D0D7DA;
-  padding: 10px;
-  text-align: center;
-  height: 80px;
-}
+/*@media (max-width: 181vh) { 
+        .centrecolumn {
+          display: none;
+        }
+*/
 
-/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
-@media (max-width: 600px) {
-  .column {
-    width: 100%;
-  }
+.rightcolumn {
+  float: left;
+  width: auto;
+  max-width: 47.5vw;
+  height: 98vh; /* Should be removed. Only for demonstration */
+  /*object-fit: cover;*/
 }
-
-
-  
-h1#red {
-  color: #955A4B;
-  font-size: 28px;
-}
-
-h1#brown {
-  color: #95814B;
-  font-size: 28px;
-}
-
-h3#brown {
-  color: #95814B;
-  ont-size: 15px;
-}
-  
-h1#blue {
-  color: #4B6876;
-  font-size: 28px;
-}
-  
-h2#blue {
-  color: #4B6876;
-  font-size: 20px;
-}
-
-h3#blue {
-  color: #4B6876;
-  font-size: 15px;
-}
-
-
-  
-</style>
+  </style>
 </head>
 <body>
 
+  <img class="vortex" src="./media/vortex.png" onclick="window.location='https://reginasar.github.io/moon';"/>
+  <img class="leftcolumn" src="./media/roof_left.png" />
+    <!-- <a id="blue" href="https://reginasar.github.io/">Home</a>-->
+  <img class="centrecolumn" src="./media/roof_centre.png" />
+  <img class="rightcolumn" src="./media/roof_right.png" />
 
-<div class="header">
-  <h1 id="blue">Regina Sarmiento 
-    <a href="https://orcid.org/0000-0002-3803-6952"><img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a> 
-    <a href="https://github.com/reginasar/"><i class="fa fa-github button" style="font-size:20px;color:#4B6876"></i></a>
-  </h1>
-  
-  <h2 id="blue">An astronomer 🔭  and data scientist, who is now playing with websites!</h2>
-</div>
-
-<div class="row">
-  <div class="column" style="background-color:#DFB2A6; cursor: pointer;" onclick="window.location='https://reginasar.github.io/experience';">
-    <h1 id="red">Experience (CV)</h1>
-    <img src="https://reginasar.github.io/media/DSC_2295_.JPG"   style="max-width: 70%; width:600px; height: 370px; object-fit: cover;" />
-  </div>
-  <div class="column" style="background-color:#95A5AC; cursor: pointer;" onclick="window.location='https://reginasar.github.io/interests';">
-    <h1 id="blue">Interests</h1>
-    <img src="https://reginasar.github.io/media/P_20190110_185747_.jpg"   style="max-width: 70%; width:600px; height: 370px; object-fit: cover;" />
-  </div>
-  <div class="column" style="background-color:#DFD0A6; cursor: pointer;" onclick="window.location='https://reginasar.github.io/pomelo';">
-    <h1 id="brown">Proud housemate</h1>
-    <img src="https://reginasar.github.io/media/DSC_2955_.JPG"   style="max-width: 70%; width:600px; height: 370px; object-fit: cover;" />
-    <!-- <h3 id="brown">Under construction!</h3> -->
-  </div>
-</div>
-
-<div class="footer">
-  <h3 id="blue">Contact: rs at reginasarmiento.net</h3>
-</div>
+  <!-- ><img src="https://reginasar.github.io/pomelo/media/rooftop.png"   style="max-width: 100%;  object-fit: cover;" /> -->
+  <!-- Just Load the oneko.js library into your document and done -->
+  <script src="./oneko_big.js"></script>
 
 </body>
 </html>
-
-
